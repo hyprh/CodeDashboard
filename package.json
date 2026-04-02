@@ -1,0 +1,15 @@
+{
+  "name": "code-dashboard",
+  "version": "1.0.0",
+  "description": "AI coding requirement dashboard with auto worktree and web terminal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-pty": "^1.0.0",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.0.5"
+  }
+}
