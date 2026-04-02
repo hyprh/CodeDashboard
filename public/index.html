@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Coding Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/xterm@5.3.0/css/xterm.min.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>AI Coding 需求 Dashboard</h1>
+
+      <section class="panel">
+        <h2>创建需求（自动创建 worktree）</h2>
+        <form id="createForm">
+          <input id="title" placeholder="需求标题" required />
+          <textarea id="description" placeholder="需求描述（可选）"></textarea>
+          <input id="repositoryPath" placeholder="目标仓库路径（默认当前项目）" />
+          <button type="submit">创建</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>需求列表</h2>
+        <div id="list"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Web Terminal</h2>
+        <div class="terminal-toolbar">
+          <select id="terminalCwd"></select>
+          <button id="startTerminal">启动终端</button>
+        </div>
+        <div id="terminal"></div>
+      </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xterm@5.3.0/lib/xterm.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xterm-addon-fit@0.8.0/lib/xterm-addon-fit.min.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
